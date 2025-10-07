@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleCalculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+      <h2>simple calculator</h2>
+      <!--input files-->
+      <input type="number" id="box1" class="valuebox" >
+      <input type="number" id="box2" class="valuebox"><br>
+       <!--radio button for the calculation-->
+      <input type="radio" id="toadd" name="math">
+      <label for="toadd">Add</label><br>
+
+      <input type="radio" id="tosub" name="math">
+      <label for="tosub">Subtract</label><br>
+    
+      <input type="radio" id="tomul" name="math">
+      <label for="tomul">Multiply</label><br>
+
+      <input type="radio" id="todivide" name="math">
+     <label for="todivide">Divide</label><br>
+      <!--submit button-->
+     <button type="submit" id="mybut" onclick="solve()">submit</button>
+      <!--paragraph to display result-->
+     <p id="answer"></p>
+   </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
